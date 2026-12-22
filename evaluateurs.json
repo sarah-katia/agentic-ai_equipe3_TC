@@ -1,0 +1,261 @@
+{
+  "_note": "DONNÉES DE TEST : informations tirées des CV, sauf les années d'expérience et le nombre d'évaluations réalisées, qui sont fictifs. À remplacer par les données RH réelles.",
+  "evaluateurs": [
+    {
+      "id": 1,
+      "nom": "Malik Boudjemaa",
+      "is_evaluateur": true,
+      "titre": "Développeur Full Stack",
+      "formation": "Étudiant ingénieur en informatique",
+      "domaine": "informatique",
+      "annees_experience": 3,
+      "nb_evaluations_realisees": 12,
+      "competences": [
+        "TypeScript",
+        "Python",
+        "C",
+        "Next.js",
+        "Express",
+        "NestJS",
+        "TanStack",
+        "Gestion de projet"
+      ],
+      "experience_encadrement": [
+        "Coordination d'équipes de plus de 120 personnes (ETIC)",
+        "Chef de projet ESI-MAINT"
+      ],
+      "creneaux": [
+        {
+          "date": "2026-12-22",
+          "debut": "09:00",
+          "fin": "11:00",
+          "poste": "P1"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nom": "Maimouna Benaïssa",
+      "is_evaluateur": true,
+      "titre": "Développeuse Front-end et mobile",
+      "formation": "Diplôme d'ingénieur en informatique (ESI)",
+      "domaine": "informatique",
+      "annees_experience": 2,
+      "nb_evaluations_realisees": 5,
+      "competences": [
+        "React",
+        "FastAPI",
+        "SQL",
+        "Pandas",
+        "Power BI",
+        "UI/UX"
+      ],
+      "experience_encadrement": [],
+      "creneaux": [
+        {
+          "date": "2026-12-22",
+          "debut": "10:00",
+          "fin": "12:00",
+          "poste": "P1"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nom": "Bilal Dubois",
+      "is_evaluateur": true,
+      "titre": "Étudiant ingénieur en informatique (3e année)",
+      "formation": "Diplôme d'ingénieur en informatique (en cours)",
+      "domaine": "informatique",
+      "annees_experience": 0,
+      "nb_evaluations_realisees": 0,
+      "competences": [
+        "JavaScript",
+        "React",
+        "Express",
+        "Python",
+        "C",
+        "Java",
+        "MySQL",
+        "Linux",
+        "Gestion de projet"
+      ],
+      "experience_encadrement": [
+        "Direction d'une équipe de 6 sur un projet étudiant"
+      ],
+      "creneaux": [
+        {
+          "date": "2026-12-22",
+          "debut": "08:00",
+          "fin": "09:00",
+          "poste": "P1"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nom": "Amina Kaci",
+      "is_evaluateur": true,
+      "titre": "Comptable junior",
+      "formation": "Licence en sciences financières et comptabilité",
+      "domaine": "comptabilite_finance",
+      "annees_experience": 0,
+      "nb_evaluations_realisees": 0,
+      "competences": [
+        "Saisie comptable",
+        "Rapprochement bancaire",
+        "Comptabilité analytique",
+        "Travaux d'inventaire",
+        "Excel"
+      ],
+      "experience_encadrement": [],
+      "creneaux": []
+    },
+    {
+      "id": 5,
+      "nom": "Nourhane Drissi",
+      "is_evaluateur": true,
+      "titre": "Ressources humaines (stagiaire en formation continue)",
+      "formation": "Licence en sciences de gestion, spécialité RH",
+      "domaine": "ressources_humaines",
+      "annees_experience": 0,
+      "nb_evaluations_realisees": 0,
+      "competences": [
+        "Entretiens structurés",
+        "Rédaction administrative",
+        "Suivi des effectifs",
+        "Gestion des dossiers",
+        "Excel"
+      ],
+      "experience_encadrement": [],
+      "creneaux": []
+    },
+    {
+      "id": 6,
+      "nom": "Hicham Marchand",
+      "is_evaluateur": true,
+      "titre": "Étudiant en systèmes informatiques, IA et vision par ordinateur",
+      "formation": "Diplôme d'ingénieur en informatique (en cours)",
+      "domaine": "informatique",
+      "annees_experience": 0,
+      "nb_evaluations_realisees": 3,
+      "competences": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "OpenCV",
+        "SQL",
+        "Linux",
+        "FastAPI"
+      ],
+      "experience_encadrement": [
+        "Vice-président du club Shellmates"
+      ],
+      "creneaux": []
+    },
+    {
+      "id": 7,
+      "nom": "Amira Mokhtari",
+      "is_evaluateur": true,
+      "titre": "Ressources humaines (stagiaire en formation continue)",
+      "formation": "Licence en sciences de gestion, spécialité RH",
+      "domaine": "ressources_humaines",
+      "annees_experience": 0,
+      "nb_evaluations_realisees": 1,
+      "competences": [
+        "Suivi des effectifs",
+        "Plan de formation",
+        "Gestion des dossiers",
+        "Rédaction administrative",
+        "Excel"
+      ],
+      "experience_encadrement": [],
+      "creneaux": [
+        {
+          "date": "2026-12-23",
+          "debut": "09:00",
+          "fin": "12:00",
+          "poste": "P2"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nom": "Coumba Renaud",
+      "is_evaluateur": true,
+      "titre": "Full Stack Developer",
+      "formation": "Master en réseaux et informatique",
+      "domaine": "informatique",
+      "annees_experience": 1,
+      "nb_evaluations_realisees": 2,
+      "competences": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "Express",
+        "SQL",
+        "Python",
+        "Tailwind",
+        "Gestion de projet"
+      ],
+      "experience_encadrement": [
+        "Coordination d'une application complète en équipe (Mesatech Systems)"
+      ],
+      "creneaux": [
+        {
+          "date": "2026-12-22",
+          "debut": "14:00",
+          "fin": "16:00",
+          "poste": "P1"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nom": "Soukaina Haouari",
+      "is_evaluateur": true,
+      "titre": "Étudiante en informatique (3e année, ESI)",
+      "formation": "Cycle ingénieur ESI (en cours)",
+      "domaine": "informatique",
+      "annees_experience": 0,
+      "nb_evaluations_realisees": 0,
+      "competences": [
+        "Python",
+        "Django",
+        "Java",
+        "MySQL",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "experience_encadrement": [
+        "Projets d'équipe de 4 à 6 personnes"
+      ],
+      "creneaux": []
+    },
+    {
+      "id": 10,
+      "nom": "Rokhaya Haouari",
+      "is_evaluateur": true,
+      "titre": "Junior Flutter Developer",
+      "formation": "Licence en génie logiciel",
+      "domaine": "informatique",
+      "annees_experience": 1,
+      "nb_evaluations_realisees": 0,
+      "competences": [
+        "Flutter",
+        "Dart",
+        "React",
+        "Next.js",
+        "Node.js",
+        "FastAPI",
+        "JavaScript",
+        "Tailwind"
+      ],
+      "experience_encadrement": [],
+      "creneaux": []
+    }
+  ]
+}

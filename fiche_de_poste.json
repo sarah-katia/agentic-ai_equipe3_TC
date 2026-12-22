@@ -1,0 +1,29 @@
+{
+  "job_postings": {
+    "id": "jp1",
+    "title": "Analyste de données"
+  },
+  "job_criteria": [
+    {
+      "id": "c1",
+      "value": "Expérience en analyse de données dans le secteur bancaire",
+      "weight": 40,
+      "is_mandatory": true,
+      "min_score": 3
+    },
+    {
+      "id": "c2",
+      "value": "Maîtrise de Power BI pour la création de tableaux de bord",
+      "weight": 35,
+      "is_mandatory": true,
+      "min_score": 3
+    },
+    {
+      "id": "c3",
+      "value": "Connaissance de SQL et de Python",
+      "weight": 25,
+      "is_mandatory": false,
+      "min_score": null
+    }
+  ]
+}

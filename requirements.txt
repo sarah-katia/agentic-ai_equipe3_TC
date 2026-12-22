@@ -1,0 +1,7 @@
+numpy
+PyMuPDF
+python-dotenv
+sentence-transformers
+openai
+requests
+

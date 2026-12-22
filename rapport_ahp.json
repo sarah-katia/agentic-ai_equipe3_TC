@@ -1,0 +1,106 @@
+{
+    "poste": "Développeur informatique",
+    "score_manager": 48.15,
+    "score_evaluateur": 34.57,
+    "moyenne_descriptive": 41.36,
+    "ecart_global": 13.58,
+    "details": [
+        {
+            "critere": "Programmation",
+            "poids_pourcentage": 44.44,
+            "note_manager": 5,
+            "note_evaluateur": 3,
+            "ecart": 2,
+            "impact_sur_100": 9.88,
+            "statut": "Divergence faible",
+            "commentaire_manager": "Très bonne maîtrise de Python.",
+            "commentaire_evaluateur": "Quelques erreurs dans le code."
+        },
+        {
+            "critere": "Bases de données",
+            "poids_pourcentage": 22.22,
+            "note_manager": 4,
+            "note_evaluateur": 4,
+            "ecart": 0,
+            "impact_sur_100": 0.0,
+            "statut": "Accord",
+            "commentaire_manager": "Bon niveau en SQL.",
+            "commentaire_evaluateur": "Bonnes connaissances en SQL."
+        },
+        {
+            "critere": "Résolution de problèmes",
+            "poids_pourcentage": 22.22,
+            "note_manager": 4,
+            "note_evaluateur": 2,
+            "ecart": 2,
+            "impact_sur_100": 4.94,
+            "statut": "Divergence faible",
+            "commentaire_manager": "Bonne approche algorithmique.",
+            "commentaire_evaluateur": "Difficulté à résoudre certains exercices."
+        },
+        {
+            "critere": "Travail en équipe",
+            "poids_pourcentage": 11.11,
+            "note_manager": 3,
+            "note_evaluateur": 4,
+            "ecart": 1,
+            "impact_sur_100": 1.23,
+            "statut": "Divergence faible",
+            "commentaire_manager": "Communication à améliorer.",
+            "commentaire_evaluateur": "Bonne communication avec le groupe."
+        }
+    ],
+    "accords": [
+        {
+            "critere": "Bases de données",
+            "poids_pourcentage": 22.22,
+            "note_manager": 4,
+            "note_evaluateur": 4,
+            "ecart": 0,
+            "impact_sur_100": 0.0,
+            "statut": "Accord",
+            "commentaire_manager": "Bon niveau en SQL.",
+            "commentaire_evaluateur": "Bonnes connaissances en SQL."
+        }
+    ],
+    "divergences": [],
+    "ahp": {
+        "matrice": [
+            [
+                1.0,
+                2.0,
+                2.0,
+                4.0
+            ],
+            [
+                0.5,
+                1.0,
+                1.0,
+                2.0
+            ],
+            [
+                0.5,
+                1.0,
+                1.0,
+                2.0
+            ],
+            [
+                0.25,
+                0.5,
+                0.5,
+                1.0
+            ]
+        ],
+        "poids": {
+            "Programmation": 44.44,
+            "Bases de données": 22.22,
+            "Résolution de problèmes": 22.22,
+            "Travail en équipe": 11.11
+        },
+        "lambda_max": 4.0,
+        "CI": 0,
+        "CR": 0.0,
+        "coherent": true
+    },
+    "rapport_qwen": "══════════════════════════════════════════\n       RAPPORT D'ANALYSE AHP\n══════════════════════════════════════════\n\n1. RÉSUMÉ GÉNÉRAL\n   Écart global de 13,58 points entre le manager et l'évaluateur, principalement lié à des perceptions opposées des compétences techniques du candidat.\n\n2. SCORES PONDÉRÉS\n   • Manager : 48,15/100\n   • Évaluateur : 34,57/100\n   • Écart : 13,58 points\n\n3. POINTS D'ACCORD\n   • Bases de données (22,22%) : note 4/5 des deux côtés, accord sur un bon niveau SQL.\n\n4. DIVERGENCES\n   • Programmation (44,44%) : Manager 5 vs Évaluateur 3 — écart 2, impact 9,88 pts\n   • Résolution de problèmes (22,22%) : Manager 4 vs Évaluateur 2 — écart 2, impact 4,94 pts\n   • Travail en équipe (11,11%) : Manager 3 vs Évaluateur 4 — écart 1, impact 1,23 pts\n\n5. ANALYSE DES COMMENTAIRES\n   • Programmation : le manager souligne la maîtrise Python, l'évaluateur relève des erreurs dans le code.\n   • Résolution de problèmes : le manager valorise l'approche algorithmique, l'évaluateur constate des difficultés sur les exercices.\n   • Travail en équipe : perceptions inversées sur la communication.\n\n6. IMPACT DES DIVERGENCES\n   • ÉLEVÉ : Programmation (9,88 pts) — critère le plus pondéré, divergence majeure.\n   • MOYEN : Résolution de problèmes (4,94 pts) — écart significatif sur une compétence clé.\n   • FAIBLE : Travail en équipe (1,23 pts) — impact limité.\n\n7. POINTS À VÉRIFIER PAR LA DRH\n   • Revoir les preuves concrètes de programmation (tests, code produit) pour trancher l'écart de 2 points.\n   • Demander à l'évaluateur le détail des exercices où le candidat a échoué.\n   • Clarifier la observation contradictoire sur la communication en équipe.\n\n8. QUESTIONS COMPLÉMENTAIRES\n   • À l'évaluateur : quelles erreurs précises ont été constatées en programmation ?\n   • Au manager : le candidat a-t-il été évalué dans des conditions comparables ?\n   • Aux deux : sur quels exercices ou mises en situation s'appuyer ?\n\n9. CONCLUSION\n   L'écart de 13,58 points est significatif et concentré sur le critère Programmation (73% de l'écart total). La matrice AHP est cohérente (CR = 0). Une vérification conjointe des preuves techniques est recommandée avant toute décision."
+}
