@@ -4,4 +4,7 @@ python-dotenv
 sentence-transformers
 openai
 requests
-
+PyMuPDF
+faiss-cpu
+streamlit
+requests
